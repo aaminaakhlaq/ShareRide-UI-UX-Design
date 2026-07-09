@@ -52,7 +52,7 @@ ShareRide aims to solve these issues by providing:
 ### Splash Screen
 
 <p align="center">
-  <img src="screenshots/1_SplashScreen.png" width="250" alt="Splash Screen">
+  <img src="Screenshots/1_SplashScreen.png" width="250" alt="Splash Screen">
 </p>
 
 ### Onboarding Screen1
